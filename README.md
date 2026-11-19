@@ -13,7 +13,7 @@
 
 ---
 
-## 📖 Tentang Vascan
+## Tentang Vascan
 
 **Vascan Recon Toolkit** adalah alat CLI (*Command Line Interface*) berbasis Python yang dirancang khusus untuk membantu *penetration tester*, *bug hunter*, dan *security researcher* dalam melakukan *reconnaissance* (pengintaian) dan mendeteksi kesalahan konfigurasi (*misconfiguration*) pada aplikasi web secara cepat, efisien, dan otomatis.
 
@@ -23,20 +23,20 @@ Tools ini menggabungkan berbagai pengecekan mulai dari *security headers*, keren
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 
 Vascan dilengkapi dengan **5 modul pemindaian** dan **sistem pelaporan** yang lengkap:
 
 | No | Modul | Deskripsi | Tipe |
 | :--- | :--- | :--- | :--- |
-| 1 | 🛡️ **Security Headers** | Deteksi HSTS, CSP, X-Frame-Options, X-Content-Type-Options, `X-Powered-By`, dan banner server yang hilang/bocor. | Pasif |
-| 2 | 🕸️ **CORS Checker** | Deteksi *wildcard* (`*`), *reflected origin*, *credentials leak* (`ACAC: true`), preflight `OPTIONS`, dan teknik *bypass* (subdomain/prefix/suffix). | Aktif |
-| 3 | 📂 **Sensitive Paths** | *Probe* path umum yang sering bocor: `.env`, `.git/config`, `backup.zip`, `config.php`, `.DS_Store`, `robots.txt`, dll. | Aktif |
-| 4 | 🔑 **Secrets Extractor** | *Grep* pola API Keys (Firebase, AWS, Stripe), JWT, dan flag CTF (`SML{...}`) dari body respons. | Pasif |
-| 5 | 🧬 **Extract Metadata** | Ekstraksi data seperti `data_enc`, `nonce`, `VITE_LIBSODIUM_KEY`, email, URL internal, dan string Base64 panjang dari API/Bundle. | Pasif |
-| 6 | 📊 **Output Generator** | Menghasilkan laporan interaktif berwarna di terminal, serta file `report.json` (untuk automation) dan `report.html` (untuk client reporting). | Built-in |
-| 7 | 🌐 **Multi-Target Mode** | Melakukan *scan* massal dari file `.txt`, atau *pipe* langsung dari tools lain (misal: hasil `crt.sh` atau `subfinder`). | Built-in |
-| 8 | ⏱️ **Rate Limiter & Proxy** | Dilengkapi pengatur kecepatan request (`--rate`), dukungan Proxy (Burp Suite/ZAP), dan *Retry* otomatis untuk mencegah blokir WAF. | Built-in |
+| 1 |  **Security Headers** | Deteksi HSTS, CSP, X-Frame-Options, X-Content-Type-Options, `X-Powered-By`, dan banner server yang hilang/bocor. | Pasif |
+| 2 |  **CORS Checker** | Deteksi *wildcard* (`*`), *reflected origin*, *credentials leak* (`ACAC: true`), preflight `OPTIONS`, dan teknik *bypass* (subdomain/prefix/suffix). | Aktif |
+| 3 |  **Sensitive Paths** | *Probe* path umum yang sering bocor: `.env`, `.git/config`, `backup.zip`, `config.php`, `.DS_Store`, `robots.txt`, dll. | Aktif |
+| 4 |  **Secrets Extractor** | *Grep* pola API Keys (Firebase, AWS, Stripe), JWT, dan flag CTF (`SML{...}`) dari body respons. | Pasif |
+| 5 |  **Extract Metadata** | Ekstraksi data seperti `data_enc`, `nonce`, `VITE_LIBSODIUM_KEY`, email, URL internal, dan string Base64 panjang dari API/Bundle. | Pasif |
+| 6 |  **Output Generator** | Menghasilkan laporan interaktif berwarna di terminal, serta file `report.json` (untuk automation) dan `report.html` (untuk client reporting). | Built-in |
+| 7 |  **Multi-Target Mode** | Melakukan *scan* massal dari file `.txt`, atau *pipe* langsung dari tools lain (misal: hasil `crt.sh` atau `subfinder`). | Built-in |
+| 8 |  **Rate Limiter & Proxy** | Dilengkapi pengatur kecepatan request (`--rate`), dukungan Proxy (Burp Suite/ZAP), dan *Retry* otomatis untuk mencegah blokir WAF. | Built-in |
 
 ---
 
@@ -59,7 +59,7 @@ Vascan dilengkapi dengan **5 modul pemindaian** dan **sistem pelaporan** yang le
 
 ---
 
-## 💻 Persyaratan Sistem
+##  Persyaratan Sistem
 
 - **Python 3.10** atau lebih baru.
 - **OS:** Linux, macOS, atau Windows (via WSL).
@@ -68,7 +68,7 @@ Vascan dilengkapi dengan **5 modul pemindaian** dan **sistem pelaporan** yang le
 
 ---
 
-## 🛠️ Instalasi dan Menjalankan
+##  Instalasi dan Menjalankan
 
 ### Opsi 1: Kali Linux / Ubuntu / macOS
 
