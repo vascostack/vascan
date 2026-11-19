@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Vascoal/vascan/main/assets/logo.png" alt="Vascan Logo" width="180"/>
+ <img src="https://raw.githubusercontent.com/Vascoal/vascan/main/docs/assets/logo.png" alt="Vascan Logo" width="150"/>
   
   <h1>VASCAN RECON TOOLKIT</h1>
   <p><b>A Modular Web Reconnaissance & Misconfiguration Scanner</b></p>
