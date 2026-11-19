@@ -18,7 +18,7 @@
 
 Tools ini menggabungkan berbagai pengecekan mulai dari *security headers*, kerentanan CORS, *sensitive path probing*, hingga ekstraksi *secrets* dan metadata tersembunyi dari response API. Pengguna tetap dituntut untuk memahami konteks temuan dan memverifikasi hasil secara manual.
 
-> **⚠️ Bukan *auto-pwner*:** Vascan tidak otomatis mengeksploitasi celah. Pengguna tetap harus menguji temuan secara etis dan mematuhi batasan *scope* yang diizinkan.
+> ** Bukan *auto-pwner*:** Vascan tidak otomatis mengeksploitasi celah. Pengguna tetap harus menguji temuan secara etis dan mematuhi batasan *scope* yang diizinkan.
 
 ---
 
