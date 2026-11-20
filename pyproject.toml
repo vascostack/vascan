@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vascan"
+version = "0.1.0"
+description = "Vasco's recon & misconfig scanner — see what's exposed before they do."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Vasco", email = "vascoalghazi4@gmail.com" }]
+keywords = ["security", "recon", "pentest", "misconfig", "bugbounty"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+dependencies = [
+    "requests>=2.31",
+    "rich>=13.7",
+    "jinja2>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "pytest-cov>=4.1", "responses>=0.25", "ruff>=0.1", "pre-commit>=3.5"]
+
+[project.urls]
+Homepage = "https://github.com/Vascoal/vascan"
+Repository = "https://github.com/Vascoal/vascan"
+Issues = "https://github.com/Vascoal/vascan/issues"
+Changelog = "https://github.com/Vascoal/vascan/blob/main/CHANGELOG.md"
+
+[project.scripts]
+vascan = "vascan.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vascan"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/vascan/data" = "vascan/data"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --cov=vascan --cov-report=term-missing"
+
+[tool.coverage.run]
+source = ["src"]
