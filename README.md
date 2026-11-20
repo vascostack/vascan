@@ -1,6 +1,6 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Vascoal/vascan/main/docs/assets/logo.png" alt="Vascan Logo" width="150"/>
-</div>
+<p align="center">
+  <img src="docs/assets/logo.png" alt="Vascan Logo" width="400">
+</p>
   
   <h1>VASCAN RECON TOOLKIT</h1>
   <p><b>A Modular Web Reconnaissance & Misconfiguration Scanner</b></p>
