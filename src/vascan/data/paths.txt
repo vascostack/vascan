@@ -1,0 +1,15 @@
+# path sensitif default
+robots.txt
+sitemap.xml
+.env
+.git/HEAD
+.git/config
+backup.zip
+config.php
+wp-config.php
+composer.json
+package.json
+server-status
+phpinfo.php
+.well-known/security.txt
+.DS_Store

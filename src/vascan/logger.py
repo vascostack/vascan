@@ -6,7 +6,6 @@ from rich.console import Console
 
 console = Console()
 
-
 def setup_logger(logfile: str | None = None, verbose: bool = False) -> logging.Logger:
     logger = logging.getLogger("vascan")
     logger.setLevel(logging.DEBUG if verbose else logging.INFO)
