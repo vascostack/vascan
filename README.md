@@ -1,15 +1,17 @@
-<p align="center">
+<div align="center">
   <img src="docs/assets/logo.png" alt="Vascan Logo" width="400">
-</p>
-  
+
   <h1>VASCAN RECON TOOLKIT</h1>
   <p><b>A Modular Web Reconnaissance & Misconfiguration Scanner</b></p>
 
-  [![PyPI](https://img.shields.io/pypi/v/vascan.svg?color=red)](https://pypi.org/project/vascan/)
-  [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-  [![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/licenses/MIT)
-  [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
+  <p>
+    <img src="https://shields.io" alt="Version 0.1.0">
+    <a href="https://www.python.org/downloads/"><img src="https://shields.io" alt="Python 3.10+"></a>
+    <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-red.svg" alt="License: MIT"></a>
+    <a href="http://makeapullrequest.com"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
+  </p>
 </div>
+
 
 ---
 
