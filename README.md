@@ -70,6 +70,12 @@ Vascan dilengkapi dengan **5 modul pemindaian** dan **sistem pelaporan** yang le
 
 ---
 
+---
+
+## ⚠️ Legal Disclaimer
+
+Penggunaan **Vascan Recon Toolkit** untuk memindai target tanpa izin tertulis adalah tindakan ilegal. Pengembang tidak bertanggung jawab atas penyalahgunaan atau kerusakan yang disebabkan oleh alat ini. Gunakan secara etis dan sesuai batasan *scope* yang diizinkan.
+
 ##  Instalasi dan Menjalankan
 
 ### Opsi 1: Kali Linux / Ubuntu / macOS
@@ -78,3 +84,8 @@ Vascan dilengkapi dengan **5 modul pemindaian** dan **sistem pelaporan** yang le
 ```bash
 sudo apt update
 sudo apt install -y python3 python3-pip python3-venv git
+
+
+
+
+
