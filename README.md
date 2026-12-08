@@ -85,6 +85,13 @@ Penggunaan **Vascan Recon Toolkit** untuk memindai target tanpa izin tertulis ad
 sudo apt update
 sudo apt install -y python3 python3-pip python3-venv git
 
+```
+
+---
+
+## 🤝 Contributors
+- [@vascostack](https://github.com)
+- [@Vascoai](https://github.com)
 
 
 
